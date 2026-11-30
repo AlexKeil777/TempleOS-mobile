@@ -1,0 +1,24 @@
+# Build output (build.py recreates all of it)
+build/
+__pycache__/
+*.pyc
+
+# Flashable images: build artifacts, attach them to a GitHub Release instead
+/TempleOS-S9plus-*.tar
+
+# Downloaded or third-party sources, including Samsung's stock firmware and TWRP
+upstream/
+
+# Working notes, object files and firmware samples
+research/
+
+# Hymn recording: only a reference, the kernel holds the melody as notes
+*.mp3
+
+# Editor settings (contain local paths)
+.vscode/
+
+# OS clutter
+Thumbs.db
+desktop.ini
+.DS_Store
