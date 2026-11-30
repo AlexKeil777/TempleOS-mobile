@@ -1,4 +1,15 @@
-# TempleOS on the Samsung Galaxy S9+
+#### TempleOS on a smartphone (Samsung Galaxy S9+)
+
+
+
+TempleOS is the life's work of one man, Terry A. Davis (1969–2018). Starting in 2003, he spent more than ten years writing all of it, alone and full-time: the boot loaders, the kernel, the file system, the window manager, the editor and its hypertext document format, the graphics, the games, the music program, and HolyC, the dialect of C that everything is written in. HolyC's compiler is also the shell, so whatever you type at the prompt is compiled to machine code and run. As his FAQ puts it, TempleOS "executes no code not written by me at any time except for a few BIOS calls for configuration".
+
+In 1996 Terry began having severe manic episodes, and he was later diagnosed with schizophrenia. He came to believe that God had told him to build a temple, and this operating system, called J Operating System, LoseThos and SparrowOS along the way, is that temple. "TempleOS is God's official temple," says its Charter. Its limits are deliberate: 640x480 in 16 colors, a single voice of sound, no networking, every program running in ring 0 with nothing off limits, and at most 100,000 lines of code, so that one person can learn the whole thing. The Charter sums it up:
+
+> The vision is the same usage model and niche as the Commodore 64 -- a non-networked, simple machine where programming was the goal, not just a means to an end.
+
+His illness also made him paranoid and often hostile online, and it made his last years hard; for a while he was homeless. He died in August 2018, at 48. He called himself the smartest programmer who ever lived. Whatever you make of that, very few people could have built what he built on their own. His community keeps TempleOS available at [templeos.org](https://templeos.org/).
+
 
 TempleOS as the phones whole operating system. Samsung's bootloader starts it on the bare ARM processor, with no Android, no Linux and no emulator underneath. HolyC is still the language: the command line compiles what you type into ARM machine code and runs it. The screen sits at the top of the phone, 640x480 in 16 colors, as wide as the panel, with black where TempleOS normaly has white. At the bottom there's an on-screen keyboard with F1 to F12, two big mouse buttons, scroll buttons and a joystick for the pointer. Touch drives the mouse too. The power key locks the phone, the volume keys set the brightness, and TempleOS's one voice of sound plays on the vibration motor. While it starts you get the logo with the sword swaying and Terry's hymn *Risen*.
 
